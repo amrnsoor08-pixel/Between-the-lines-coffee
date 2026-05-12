@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Between The Lines | Menu</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+background:#0a0a0a;
+color:#fff;
+overflow-x:hidden;
+}
+
+/* INTRO */
+
+.intro{
+position:fixed;
+inset:0;
+background:#0a0a0a;
+z-index:9999;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+animation:fadeOut 1s ease 3s forwards;
+}
+
+.intro h1{
+font-size:75px;
+color:#d4af37;
+letter-spacing:10px;
+text-shadow:0 0 30px rgba(212,175,55,0.7);
+}
+
+.intro span{
+color:#aaa;
+margin-top:10px;
+letter-spacing:4px;
+}
+
+@keyframes fadeOut{
+to{opacity:0;visibility:hidden;}
+}
+
+/* BACKGROUND */
+
+.bg{
+position:fixed;
+inset:0;
+z-index:-2;
+background:
+radial-gradient(circle at top,#d4af3720,transparent 45%),
+radial-gradient(circle at bottom,#ffffff10,transparent 45%);
+}
+
+/* HEADER */
+
+.header{
+text-align:center;
+padding:30px 15px;
+}
+
+.header h1{
+font-size:60px;
+font-weight:900;
+color:#d4af37;
+text-shadow:0 0 25px rgba(212,175,55,0.6);
+}
+
+.header p{
+color:#ccc;
+margin-top:8px;
+}
+
+/* HERO */
+
+.hero{
+width:92%;
+max-width:1000px;
+height:240px;
+margin:20px auto;
+border-radius:18px;
+overflow:hidden;
+position:relative;
+}
+
+.hero img{
+width:100%;
+height:100%;
+object-fit:cover;
+filter:brightness(0.6);
+}
+
+.hero-text{
+position:absolute;
+bottom:20px;
+right:20px;
+font-size:22px;
+font-weight:800;
+}
+
+/* CONTAINER */
+
+.container{
+max-width:950px;
+margin:auto;
+padding:15px;
+}
+
+/* CATEGORY */
+
+.cat{
+background:#111;
+border:1px solid #222;
+border-radius:14px;
+margin-bottom:12px;
+overflow:hidden;
+}
+
+.cat-header{
+padding:15px;
+cursor:pointer;
+display:flex;
+justify-content:space-between;
+align-items:center;
+font-size:18px;
+font-weight:900;
+color:#d4af37;
+}
+
+.arrow{transition:.3s;}
+.cat.active .arrow{transform:rotate(180deg);}
+
+.items{
+display:none;
+padding:0 15px 15px;
+}
+
+.cat.active .items{
+display:block;
+}
+
+.item{
+display:flex;
+justify-content:space-between;
+padding:10px 0;
+border-bottom:1px solid #222;
+}
+
+.item:last-child{border:none;}
+
+.price{
+color:#d4af37;
+font-weight:900;
+}
+
+/* CONTACT */
+
+.contact{
+margin-top:50px;
+padding:35px 15px;
+text-align:center;
+border-top:1px solid rgba(212,175,55,0.2);
+background:#0c0c0c;
+}
+
+.contact h2{
+color:#d4af37;
+font-size:28px;
+font-weight:900;
+margin-bottom:20px;
+}
+
+.socials{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.social-btn{
+text-decoration:none;
+padding:14px 20px;
+border-radius:14px;
+font-weight:800;
+transition:.3s;
+}
+
+.insta{
+background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);
+color:#fff;
+}
+
+.fb{
+background:#1877f2;
+color:#fff;
+}
+
+.social-btn:hover{
+transform:translateY(-5px);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:15px;
+color:#777;
+font-size:13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+<div class="intro">
+<h1>MENU</h1>
+<span>Between The Lines Coffee</span>
+</div>
+
+<div class="bg"></div>
+
+<div class="header">
+<h1>بين السطور</h1>
+<p>قهوتك تُقرأ قبل أن تُشرب</p>
+</div>
+
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=2000&auto=format&fit=crop">
+<div class="hero-text">Welcome to Between The Lines</div>
+</div>
+
+<div class="container">
+
+<!-- COFFEE -->
+<div class="cat">
+<div class="cat-header" onclick="toggle(this)">
+☕ COFFEE & ESPRESSO <span class="arrow">▼</span>
+</div>
+<div class="items">
+
+<div class="item"><div>TURKISH COFFEE (S/D)</div><div class="price">1.00 / 1.50</div></div>
+<div class="item"><div>SINGLE / DOUBLE ESPRESSO</div><div class="price">1.00 / 1.75</div></div>
+<div class="item"><div>AMERICANO / AMERICAN</div><div class="price">1.75</div></div>
+<div class="item"><div>CORTADO / FLAT WHITE</div><div class="price">2.00 / 1.75</div></div>
+<div class="item"><div>ESPRESSO (LONGO / MACCHIATO)</div><div class="price">2.00</div></div>
+<div class="item"><div>V.60</div><div class="price">2.50</div></div>
+<div class="item"><div>BLACK EYE / RED EYE</div><div class="price">2.50 / 2.00</div></div>
+<div class="item"><div>LATTE / SPANISH LATTE</div><div class="price">2.00 / 2.25</div></div>
+<div class="item"><div>MATCHA LATTE</div><div class="price">2.50</div></div>
+<div class="item"><div>CAPPUCCINO</div><div class="price">2.00</div></div>
+<div class="item"><div>MOCHA (DARK / WHITE)</div><div class="price">2.25</div></div>
+<div class="item"><div>CARAMEL MACCHIATO</div><div class="price">2.25</div></div>
+<div class="item"><div>CHAI KARAK / SAHLAB</div><div class="price">1.75 / 1.50</div></div>
+<div class="item"><div>HOT CHOCOLATE / BET HOT CHOCOLATE</div><div class="price">2.00 / 2.50</div></div>
+<div class="item"><div>FLAVOURED TEA / HERBS</div><div class="price">1.25 / 1.00</div></div>
+
+</div>
+</div>
+
+<!-- COLD -->
+<div class="cat">
+<div class="cat-header" onclick="toggle(this)">
+❄️ COLD DRINKS <span class="arrow">▼</span>
+</div>
+<div class="items">
+
+<div class="item"><div>ICED LATTE / ICED AMERICANO</div><div class="price">2.00 / 1.75</div></div>
+<div class="item"><div>ICED MOCHA</div><div class="price">2.50</div></div>
+<div class="item"><div>ICED SPANISH LATTE</div><div class="price">2.50</div></div>
+<div class="item"><div>ICED CARAMEL MACCHIATO</div><div class="price">2.50</div></div>
+<div class="item"><div>ICED TEA (PEACH & LEMON)</div><div class="price">2.00</div></div>
+<div class="item"><div>ICED MATCHA / ICED V.60</div><div class="price">3.00</div></div>
+<div class="item"><div>FRAPPE (VANILLA/MOCHA/CARAMEL)</div><div class="price">2.75</div></div>
+<div class="item"><div>BET FRAPPE PISTACHIO</div><div class="price">3.25</div></div>
+<div class="item"><div>MILK SHAKE (V/C/S)</div><div class="price">2.75</div></div>
+<div class="item"><div>BET MILK SHAKE</div><div class="price">3.00</div></div>
+
+</div>
+</div>
+
+<!-- MOJITO -->
+<div class="cat">
+<div class="cat-header" onclick="toggle(this)">
+🍹 MOJITO & MOCKTAIL <span class="arrow">▼</span>
+</div>
+<div class="items">
+
+<div class="item"><div>MOJITO (SEVEN / SODA)</div><div class="price">2.25</div></div>
+<div class="item"><div>MOJITO (BOOM BOOM / RED BULL)</div><div class="price">2.50 / 2.75</div></div>
+<div class="item"><div>BET MOJITO</div><div class="price">2.50</div></div>
+<div class="item"><div>BET MOCKTAIL</div><div class="price">2.75</div></div>
+<div class="item"><div>PASSION / ORANGE CREAMY</div><div class="price">2.50</div></div>
+<div class="item"><div>MIX FRUIT</div><div class="price">2.25</div></div>
+
+</div>
+</div>
+
+<!-- JUICES -->
+<div class="cat">
+<div class="cat-header" onclick="toggle(this)">
+🥤 FRESH JUICE & SMOOTHIES <span class="arrow">▼</span>
+</div>
+<div class="items">
+
+<div class="item"><div>FRESH JUICE (ALL FLAVORS)</div><div class="price">2.50</div></div>
+<div class="item"><div>LEMON JUICE / MINT</div><div class="price">2.00 / 2.25</div></div>
+<div class="item"><div>PINEAPPLE / GUAVA</div><div class="price">2.00</div></div>
+<div class="item"><div>SMOOTHIES (ALL)</div><div class="price">2.50</div></div>
+
+</div>
+</div>
+
+<!-- SANDWICH -->
+<div class="cat">
+<div class="cat-header" onclick="toggle(this)">
+🥪 SANDWICHES & SALADS <span class="arrow">▼</span>
+</div>
+<div class="items">
+
+<div class="item"><div>TURKEY / HALLOUMI</div><div class="price">1.75</div></div>
+<div class="item"><div>HEALTHY SANDWICH</div><div class="price">2.00</div></div>
+<div class="item"><div>CAESAR SALAD</div><div class="price">1.75</div></div>
+<div class="item"><div>FAJITA / CRISPY FILLET</div><div class="price">2.25</div></div>
+<div class="item"><div>FRIES</div><div class="price">0.50 / 1.00</div></div>
+
+</div>
+</div>
+
+<!-- SWEETS -->
+<div class="cat">
+<div class="cat-header" onclick="toggle(this)">
+🍰 SWEETS <span class="arrow">▼</span>
+</div>
+<div class="items">
+
+<div class="item"><div>SAN SEBASTIAN</div><div class="price">3.00</div></div>
+<div class="item"><div>CHEESECAKE</div><div class="price">2.50</div></div>
+<div class="item"><div>RED VELVET</div><div class="price">2.00</div></div>
+<div class="item"><div>DOUBLE CHOCOLATE / TIRAMISU</div><div class="price">2.00</div></div>
+<div class="item"><div>CAKE</div><div class="price">2.00 / 1.50</div></div>
+<div class="item"><div>BROWNIE</div><div class="price">1.75</div></div>
+<div class="item"><div>COOKIES</div><div class="price">1.25 / 1.75</div></div>
+
+</div>
+</div>
+
+</div>
+
+<!-- CONTACT -->
+
+<div class="contact">
+
+<h2>تواصل معنا</h2>
+
+<div class="socials">
+
+<a class="social-btn insta" target="_blank"
+href="https://www.instagram.com/betweenthelinescoffee.jo?igsh=dTIzZHU3Y2N0djUx">
+📸 Instagram
+</a>
+
+<a class="social-btn fb" target="_blank"
+href="https://www.facebook.com/share/186N9gPtNr/?mibextid=wwXIfr&ref=xav_pl_fb_external_link_ios">
+📘 Facebook
+</a>
+
+</div>
+
+</div>
+
+<footer>©️ Between The Lines Coffee</footer>
+
+<script>
+function toggle(el){
+el.parentElement.classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
